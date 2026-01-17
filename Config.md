@@ -31,4 +31,4 @@ This value is the time it takes after putting up an auction with /ah until it ac
 ### filler-item
 This is the item used for the background of the **/ah** gui. You can see which slots of the **/ah** gui count as a background by doing **/ah** and the slots with black stained glass pains count as backgrounds if the item has not been changed. Set this to **AIR** if you want the background item to be air. This value must be valid Bukkit Material. See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for a list of valid items.
 
-**Page WIP**
+**Rest of Page WIP**
