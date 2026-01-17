@@ -1,0 +1,54 @@
+## 1.4
+
+- added BID Auctions [/ah bid <amount>]
+- minimum bin/bid price
+- [/ah about]
+- item_model and custom_model_data as further options to the blacklist
+- you can now use %price% or %number% in the messages.yml file to specify if the currency symbol should be used in a message (please report messages I overlooked)
+- the "Value with taxes: <number>" on the collect sold auction inventory now actually takes taxes into account
+- optimized imports and removed unused dependencies
+- made it possible to click your own items in the ah and cancel the auction that way
+- restructured data files into a directory (dw, it automatically updates and moves the files)
+- made the whole GUI data driven - customizable layout (change it in layout.yml)
+- [/ah test saveitemtolayout.yml] to save the item in your main hand to the file, so you can have custom items (even with custom textures) in the auction house as buttons
+- you can specify a decimal point now when you create an auction if you put a suffix like k or m: [/ah sell 1.2m]
+- made all the sounds customizable in layout.yml
+- the auction sort, order and BIN filter never reset, even if you close your inventory or the server reloads
+- the pages number in the ah now starts from 1 and not 0
+
+## 1.3.9
+- added support for MiniMessages and Hex color coding. (adventure API) Notice that you can't have both the legacy color codes (§e) and the miniMessages (<yellow>text</yellow>) in the exact same string under messages.yml
+- added auction announcements (can be disabled in the config) to send a message to all players who have it enabled when a new auction is set up (toggleable with "/ah announce")
+- when an auction is sold while the player is offline and then rejoins (with auto collect enabled in the config) the player in the message in chat was the player itself and not the buyer's name; fixed that
+- added a small delay to the sold message when a player joins, so the join messages comes after custom join messages
+- made the color of the %price% configurable in messages.yml by moving the "currency:" option from the config.yml into there
+- also moved "currency-before-number:", "format-numbers:" and "format-time-characters" from the config.yml into the messages.yml under "placeholders"
+
+## 1.3.8
+- fixed a duping glitch (how it worked: go to cancel an item, but stop on the confirmation inventory. Then another player buys that item. After that you cancel the auction and get the item too; same went for partially sold items)
+- added the option to auto-collect purchased items - in the config.yml
+- the arrows allowed to go to one more empty page if the first page was filled with items; fixed that
+- made it possible to open a shulker box also when being in the inventory of your own auctions and int the item view inventory before the confirmation inventory
+- when clicking in your inventory with the auction inventory open, the plugin doesn't think anymore that you're pressing the things in the auction
+- small tweaks (like not playing a sound when clicking the arrows when the page isn't changed, adding the display-update in ticks to be customizable) 
+
+## 1.3.7
+- added a setting in the config.yml to enable to choose the amount you want to buy ("partial-selling")
+- fixed canceling or deleting an auction by a moderator with /ah admin (Why did nobody notice that it broke 6 updates ago??!)
+- admins can expire or delete their own auctions now with /ah admin
+- made the cancel button in the item-buy-confirm inventory take the player back to the ah instead of closing their inventory
+- pressing cancel instead of confirm when buying an item takes the player back to the ah instead of closing their inventory
+- the sorting, search and page are conserved when clicking on an item or going to your own auctions and going back; not reset anymore
+
+## 1.3.6
+- added a shulker box sound when viewing a shulker box in the ah
+- if you search for items, also shulker boxes that contain that item will be listed
+- made an option in config.yml to put the currency symbol before the number (it's now possible to make it $4 instead of 4$)
+- /ah sell <price> <amount>
+- added a blacklist (/ah blacklist add <contains_lore|exact|material|name_contains>)
+- made the item in the displays update not only when the material changes, but when anything of the displayed item is different
+
+## 1.3.5
+- fixed a small typo in messages.yml (it will only update if you delete the file; then it's recreated) (npc-usage: "/ah summon npc facing <direcction>")
+
+Older changelogs can be found at https://www.spigotmc.org/resources/auction-house.125238/updates.
