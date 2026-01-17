@@ -14,7 +14,7 @@ You can download the plugin officially from 1 of 3 sources:
 
 # Installing Onto Your Server
 1. Stop your server. 
-2. Put the .jar file downloaded from 1 of the 3 sources above into the /plugins folder.
+2. Put the **.jar** file downloaded from 1 of the 3 sources above into the **/plugins** folder.
 3. Start the server.
 
 If you have the proper server type and version with the required plugins it should start up smoothly. If the server does not start or the plugin fails to load, contact [support](https://github.com/ElaineQheart/Auction-House/wiki/support) or make open an [issue](https://github.com/ElaineQheart/Auction-House/issues). You can see if the plugin loaded correctly by using **/ah** after the server started.
