@@ -51,4 +51,4 @@
 ## 1.3.5
 - fixed a small typo in messages.yml (it will only update if you delete the file; then it's recreated) (npc-usage: "/ah summon npc facing <direcction>")
 
-Older changelogs can be found at https://www.spigotmc.org/resources/auction-house.125238/updates.
+**Older changelogs can be found at https://www.spigotmc.org/resources/auction-house.125238/updates.**
