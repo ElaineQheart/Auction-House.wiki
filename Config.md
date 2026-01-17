@@ -2,8 +2,8 @@ Configuring the Auction House plugin is relatively simple. Each aspect of the pl
 # config.yml
 
 _[Raw default config.yml file:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
-
-```tax: 0.01                                   # 1% tax
+```
+tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
 filler-item: "BLACK_STAINED_GLASS_PANE"
 default-max-auctions: 10
@@ -21,3 +21,14 @@ bid-auction-duration: 7200                  # the time a bidding auction lasts i
 min-bid: 1                                  # the minimum bid price
 last-bid-extra-time: 60                     # if the auction time is less than this when a bid is placed, it's set to this
 bid-increase-percent: 25                    # how much each bid has to increase at least
+```
+### tax
+The tax set is the amount of currency the player putting up the auction will not get when their auction is bought based on the price it is bought for.Example: If a player buys an item off the auction house for $1000 the player that put up the auction will get $990 if this value is set to **0.01**. Set this to **0** if you want to disable. This value must be a number. 
+
+### auction-setup-time
+This value is the time it takes after putting up an auction with /ah until it actually appears on the auction house in seconds. This value must be a number.
+
+### filler-item
+This is the item used for the background of the **/ah** gui. You can see which slots of the **/ah** gui count as a background by doing **/ah** and the slots with black stained glass pains count as backgrounds if the item has not been changed. This value must be valid Bukkit Material. See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for a list of valid items.
+
+**Page WIP**
