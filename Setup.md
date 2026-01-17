@@ -2,7 +2,7 @@
 Auction House supports Bukkit, Spigot, Paper, and Purpur server types and all versions from 1.21.0 to 1.21.11. Other forks of Spigot and Paper may work and versions prior to 1.21.0 but it is not guaranteed.
 
 # Requirements
-Before using this plugin, you must have these dependant plugins:
+Before using this plugin, you must have these dependent plugins:
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) - https://www.spigotmc.org/resources/vault.34315/
 - Any economy plugin, like [Essential](https://essentialsx.net/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/).
 
