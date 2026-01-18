@@ -1,3 +1,7 @@
+## 1.4.1
+
+- the plugin should now also work in versions prior to 1.21.5 
+
 ## 1.4
 
 - added BID Auctions [/ah bid <amount>]
