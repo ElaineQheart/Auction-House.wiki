@@ -1,4 +1,4 @@
-Configuring the Auction House plugin is relatively simple. Each aspect of the plugin you can configure will be listed here with short descriptions of what each configuration does. 
+Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does.
 # config.yml
 
 _[Raw default config.yml file:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
