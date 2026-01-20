@@ -80,7 +80,7 @@ The minimum a player can bid on auctions as a percentage based on the current bi
 Don't change this value if it is in your config.yml file.
 
 ### currency-symbol
-Old value for config.yml files generated on versions before [1.3.8](https://github.com/ElaineQheart/Auction-House/wiki/Update-Changelogs-History#138). Does nothing, can be deleted if you want.
+Old value for config.yml files generated on versions before [1.3.8](https://github.com/ElaineQheart/Auction-House/wiki/Update-Changelogs-History#138). Does nothing because this value was moved to messages.yml, can be deleted if you want.
 
 # permissions.yml
 
