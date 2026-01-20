@@ -1,7 +1,7 @@
 Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does.
 # config.yml
 
-_[Default config.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
+_[Raw default config.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
@@ -67,10 +67,10 @@ The default duration in seconds of bid auctions if the player posting the auctio
 The minimum starting price a player can post a bid auction for an item on the auction house for. This value must be a number.
 
 ### last-bid-extra-time
-The time in seconds the remaining time a bid auction is set to if a player bids on the auction when the remaining time in less than this value. Example: If a player bids on a auction with 30 seconds left and this value is set to **60**, the remaining time of the auction will be set to 60 seconds. This value must be an integer.
+The time in seconds a bid auction is set to if a player bids on the auction when the remaining time is less than this value. Example: If a player bids on an auction with 30 seconds left and this value is set to **60**, the remaining time of the auction will be set to 60 seconds. This value must be an integer.
 
 ### bid-increase-percent
-The minimum a player can bid on auctions as a percentage based on the current bid price. Example: If the current bid of a bid action is $1000 and this value is set to **25**, a player must bid at least $1250 on the auction for it to be a valid bid. This value must be an integer.
+How much the bid price increases each time a player bids. (Players cam always bid higher than this) Example: If the current bid of an action is $1000 and this value is set to **25**, a player must bid at least $1250 for it to be a valid bid. This value must be an integer.
 
 ### plugin-version
 Don't change this value if it is in your config.yml file.
@@ -80,7 +80,7 @@ Old value for config.yml files generated on versions before [1.3.8](https://gith
 
 # permissions.yml
 
-_[Raw default permissions.yml file:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
+_[Raw default permissions.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
 ```
 auction-slots:
 bin-auction-duration:
