@@ -32,7 +32,7 @@ This value is the time it takes after putting up an auction with /ah until it ac
 This is the item used for the background of the **/ah** gui. You can see which slots of the **/ah** gui count as a background by doing **/ah** and the slots with black stained glass pains count as backgrounds if the item has not been changed. Set this to **AIR** if you want the background item to be air. This value must be valid Bukkit Material. See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for a list of valid items.
 
 ### default-max-auctions
-This value is the default max auctions a play my have up at a time if they do not have any permissions that gives them more. (see permissions.yml) This value must be a integer number.
+This value is the default max auctions a play my have up at a time if they do not have any permissions that gives them more. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be a integer number.
 
 ### sold-message
 Whether or not to send messages to the player that put up the auction when their auction gets sold. This value must be true or false. True means a sold message will be sent, false means it will not be and for players to know if their auction is sold they will have to check their auctions.
@@ -56,7 +56,7 @@ Set to true to enable a message that is sent to all players when an auction is p
 Set to true to enable bin auctions which can be made with /ah sell <price>. Set to false to not allow bin auctions on your server. If bid and bin auctions are disabled players can not put items on the auction house. This value must be true or false.
 
 ### bin-auction-duration
-The default duration in seconds of bin auctions if the player posting the auction has no other permission to increase this value. (See permissions.yml) This value must be an integer.
+The default duration in seconds of bin auctions if the player posting the auction has no other permission to increase this value. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be an integer.
 
 ### min-bin
 The minimum price a player can sell/bin an item on the auction house for. This value must be a number.
@@ -65,7 +65,7 @@ The minimum price a player can sell/bin an item on the auction house for. This v
 Set to true to enable bid auctions which can be made with /ah bid <price>. Set to false to not allow bid auctions on your server. If bid and bin auctions are disabled players can not put items on the auction house. This value must be true or false.
 
 ### bin-auction-duration
-The default duration in seconds of bid auctions if the player posting the auction has no other permission to increase this value. (See permissions.yml) This value must be an integer.
+The default duration in seconds of bid auctions if the player posting the auction has no other permission to increase this value. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be an integer.
 
 ### min-bin
 The minimum starting price a player can post a bid auction for an item on the auction house for. This value must be a number.
