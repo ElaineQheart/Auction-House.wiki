@@ -84,4 +84,45 @@ Old value for config.yml files generated on versions before [1.3.8](https://gith
 
 # permissions.yml
 
+_[Raw default permissions.yml file:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
+```
+auction-slots:
+bin-auction-duration:
+bid-auction-duration:
+
+#  auction-slots:
+#    vip: 12
+#    mvp: 15
+#    custom.example.permission: 50
+#  bin-auction-duration:
+#    vip: 259200 # 3 days = 259200 seconds
+#    mvp: 345600 # 4 days
+#    custom.example.permission: 432000 # 5 days
+#  bid-auction-duration:
+#    vip: 10800 # 3 hours
+#    mvp: 10800 # 3 hours
+#    custom.example.permission: 86400 # 24 hours
+```
+The sudo text(lines starting with #) is an example of of a working permissions.yml file. The format for this file is as follows:
+```
+auction-slots:
+  yourPermission: #
+  yourPermission: #
+  yourPermission: #
+bin-auction-duration:
+  yourPermission: #
+  yourPermission: #
+  yourPermission: #
+bid-auction-duration:
+  yourPermission: #
+  yourPermission: #
+  yourPermission: #
+```
+The permission name is the permission that you will use in your permissions plugin to give players. The permission is not "**auctionhouse.yourPermission**" unless that's what you set the permission too. The **#** must be a number for each value. For **bin-auction-duration** the **#** represents the number is seconds of a posted bid auction duration for players with that permission. For **bid-auction-duration** the **#** represents the number is seconds of a posted bid auction duration for players with that permission.
+
+# messages.yml
+
+# permissions.yml
+
+
 **Rest of Page WIP**
