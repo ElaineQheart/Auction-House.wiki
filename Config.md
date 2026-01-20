@@ -122,7 +122,7 @@ The permission name is the permission that you will use in your permissions plug
 
 # messages.yml
 
-# permissions.yml
+# layout.yml
 
 
 **Rest of Page WIP**
