@@ -28,7 +28,7 @@ The tax set is the amount of currency the player putting up the auction will not
 This value is the time it takes after putting up an auction with /ah until it actually appears on the auction house in seconds. Set this to **0** if you want auctions to appear instantly. This value must be a number.
 
 ### default-max-auctions
-This value is the default max auctions a player may have up at a time if they do not have any permissions that gives them more. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be a integer number.
+This value is the default max auctions a player can have at a time if they do not have any permissions that gives them more. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be a integer number.
 
 ### sold-message
 Whether or not to send messages to the player that put up the auction when their auction gets sold. This value must be true or false. True means a sold message will be sent, false means it will not be and for players to know if their auction is sold they will have to check their auctions.
