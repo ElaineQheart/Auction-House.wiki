@@ -125,7 +125,47 @@ The permission name is the permission that you use in your permissions plugin to
 If a player has none of these permissions, the default values from the [config.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#configyml) are used.
 
 # messages.yml
-___WIP___
+_A raw default messages.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/messages.yml)._
+
+At the top of the messages.yml file you will see the list of color codes and text format codes but MiniMessage also can be used. (See https://docs.papermc.io/adventure/minimessage/) Not recommended to edit the messages.yml file unless you know what you are doing because one instance improper yaml formatting can cause the auction house to not be able to be used. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted but that can also be hard to understand. If you ever want to reset your messages.yml file, simply delete it and restart your server.
 
 # layout.yml
-___WIP___
+_A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
+
+Just like the messages.yml file, wrongly formatting this file can cause the auction house to not be used. Formatting this is simply then it looks:
+```
+ah-layout:
+  - '# # # # # # # # #'
+  - '# . . . . . . . #'
+  - '# . . . . . . . #'
+  - '# . . . . . . . #'
+  - '# # # # # # # # #'
+  - 's o # p r n # f m'
+my-ah-layout:
+  - '# # # # # # # # #'
+  - '# . . . . . . . #'
+  - '# . . . . . . . #'
+  - '# . . . . . . . #'
+  - '# # # # # # # # #'
+  - 'b o # p r n # d i'
+```
+
+The "." icon cannot be changed because it represents and item that changes. Its position can be moved however and the amount like if you want all background items to be replaced by auction slots, replace "#" with ".".
+- For **ah-layout** "." represents the active auctions players can buy and bid on with /ah. 
+- For **my-ah-layout** "." represents the players auctions that are active or unclaimed by the player.
+
+Other item like "#" or "s" can be edited with the following format: (example is the "s" item)
+```
+s:
+  ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4671
+  id: minecraft:oak_sign
+  count: 1
+  schema_version: 1
+```
+- Only change "==: org.bukkit.inventory.ItemStack" if you are using a custom plugin to add items like ItemsAdder. 
+- "DataVersion" is the Data Version of the item you want to use.
+- "id:" is the item id of the item you want the item you want to use.
+- "schema_version:" is the schematic version of the item.
+
+Other items in the auction can be customized that are not in the two menus that can be edited. and they can all be found in the layout.yml file.
