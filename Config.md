@@ -1,7 +1,7 @@
 Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does.
 # config.yml
 
-_[Raw default config.yml file:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
+_[Default config.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
