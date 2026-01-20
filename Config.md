@@ -31,22 +31,22 @@ This value is the time it takes after putting up an auction with /ah until it ac
 This value is the default max auctions a player can have at a time if they do not have any permissions that gives them more. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be a integer number.
 
 ### sold-message
-Whether or not to send messages to the player that put up the auction when their auction gets sold. This value must be true or false. True means a sold message will be sent, false means it will not be and for players to know if their auction is sold they will have to check their auctions.
+Whether or not to send messages to the player that put up the auction when their auction are sold. This value must be true or false.
 
 ### auto-collect
-If set to true then players will automatically get their money from sold auctions automatically, if false they will have to claim it from the sold message or by viewing their auctions. This value must be true or false.
+Whether or not players automatically get their money from sold auctions. If it is set to false they will have to claim it from the sold message or by viewing their auctions. This value must be true or false.
 
 ### partial-selling
-If set to true players will be able to buy certain amount of an item from bin auctions. If set to false players can only buy the entire stack of the auction. This value must be true or false.
+If set to true players will be able to choose to buy only a certain amount of an item from a bin auction. If set to false players can only buy the entire stack of the auction. This value must be true or false.
 
 ### admin-permission
 The permission name for admin commands. (See Commands & Permissions). This value must be a string.
 
 ### display-update
-The interval in ticks between item display updates. This value must be a integer. Set to 1 for instant display but this can affect server performance. Value of 20 recommended.
+The interval in ticks between item display updates. This value must be an integer. Set to 1 for instant updates, but this can affect server performance. Value of 20 recommended.
 
 ### auction-announcements
-Set to true to enable a message that is sent to all players when an auction is posted. Players can toggle this with /ah announce if they don't want to see the message only when the value is set to true. This value must be true or false.
+A message is sent to all players when an auction is posted. Players can toggle this with /ah announce if they don't want to see the message. If this setting is set to false, it is disabled completely and that command doesn't exist. This value must be true or false.
 
 ### bin-auctions
 Set to true to enable bin auctions which can be made with /ah sell <price>. Set to false to not allow bin auctions on your server. If bid and bin auctions are disabled players can not put items on the auction house. This value must be true or false.
