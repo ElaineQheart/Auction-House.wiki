@@ -1,4 +1,4 @@
-Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does.
+Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does. All files can be reset by simply deleting them and restarting the server.
 # config.yml
 
 _[Raw default config.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
@@ -127,8 +127,7 @@ If a player has none of these permissions, the default values from the [config.y
 # messages.yml
 _A raw default messages.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/messages.yml)._
 
-At the top of the messages.yml file you will see the list of color codes and text format codes but MiniMessage also can be used. (See https://docs.papermc.io/adventure/minimessage/) Not recommended to edit the messages.yml file unless you know what you are doing because one instance improper yaml formatting can cause the auction house to not be able to be used. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted but that can also be hard to understand. If you ever want to reset your messages.yml file, simply delete it and restart your server.
-
+At the top of the messages.yml file you will see the list of color codes and text format codes but MiniMessage also can be used. (See https://docs.papermc.io/adventure/minimessage/) Not recommended to edit the messages.yml file unless you know what you are doing because one instance improper yaml formatting can cause the auction house to not be able to be used. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted but that can also be hard to understand.
 # layout.yml
 _A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
 
