@@ -4,7 +4,7 @@ Use the navigation bar on the right to go to different pages or click on the tex
 
 - [Setup](https://github.com/ElaineQheart/Auction-House/wiki/setup)
 - [Commands & Permissions](https://github.com/ElaineQheart/Auction-House/wiki/commandspermissions) _Page WIP_
-- [Config](https://github.com/ElaineQheart/Auction-House/wiki/config) _Page WIP_
+- [Config](https://github.com/ElaineQheart/Auction-House/wiki/config)
 > - [config.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#configyml)
 > - [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)
 > - [messages.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#messagesyml)
