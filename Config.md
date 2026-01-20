@@ -165,7 +165,7 @@ s:
 ```
 - Only change "==: org.bukkit.inventory.ItemStack" if you are using a custom plugin to add items like ItemsAdder. 
 - "DataVersion" is the Data Version of the item you want to use.
-- "id:" is the item id of the item you want the item you want to use.
+- "id:" is the item id of the item you want the item you want to use. This is the only thing you should change if you are just changing the item to another vanilla item.
 - "schema_version:" is the schematic version of the item.
 
 Other items in the auction can be customized that are not in the two menus that can be edited. and they can all be found in the layout.yml file.
