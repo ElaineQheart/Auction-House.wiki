@@ -5,7 +5,6 @@ _[Raw default config.yml file:](https://raw.githubusercontent.com/ElaineQheart/A
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
-filler-item: "BLACK_STAINED_GLASS_PANE"
 default-max-auctions: 10
 sold-message: true                          # send a message to the player when one of their auctions is sold
 auto-collect: false                         # automatically gives the money to the player when an auction is bought and removes it from the ah
@@ -27,9 +26,6 @@ The tax set is the amount of currency the player putting up the auction will not
 
 ### auction-setup-time
 This value is the time it takes after putting up an auction with /ah until it actually appears on the auction house in seconds. Set this to **0** if you want auctions to appear instantly. This value must be a number.
-
-### filler-item
-This is the item used for the background of the **/ah** gui. You can see which slots of the **/ah** gui count as a background by doing **/ah** and the slots with black stained glass pains count as backgrounds if the item has not been changed. Set this to **AIR** if you want the background item to be air. This value must be valid Bukkit Material. See https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for a list of valid items.
 
 ### default-max-auctions
 This value is the default max auctions a play my have up at a time if they do not have any permissions that gives them more. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be a integer number.
