@@ -120,9 +120,6 @@ bid-auction-duration:
 ```
 The permission name is the permission that you will use in your permissions plugin to give players. The permission is not "**auctionhouse.yourPermission**" unless that's what you set the permission too. The **#** must be a number for each value. For **auction-slots** the **#** represents the max number of auctions a player with this permission can have up at one time. For **bin-auction-duration** the **#** represents the number is seconds of a posted bid auction duration for players with that permission. For **bid-auction-duration** the **#** represents the number is seconds of a posted bid auction duration for players with that permission. If a player has none of these permissions they will use the values defined in [config.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#configyml).
 
-# messages.yml
+# messages.yml __WIP__
 
-# layout.yml
-
-
-**Rest of Page WIP**
+# layout.yml __WIP__
