@@ -131,7 +131,7 @@ At the top of the messages.yml file you will see the list of color codes and tex
 # layout.yml
 _A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
 
-Just like the messages.yml file, wrongly formatting this file can cause the auction house to not be used. Formatting this is simply then it looks:
+Just like the messages.yml file, wrongly formatting this file can cause the auction house to not be used. The first section should be formatted as follows:
 ```
 ah-layout:
   - '# # # # # # # # #'
@@ -148,12 +148,13 @@ my-ah-layout:
   - '# # # # # # # # #'
   - 'b o # p r n # d i'
 ```
+This first section of the layout.yml file allows you to move around the icons in the auction house gui layout and the my auctions gui layout.
 
 The "." icon cannot be changed because it represents and item that changes. Its position can be moved however and the amount like if you want all background items to be replaced by auction slots, replace "#" with ".".
 - For **ah-layout** "." represents the active auctions players can buy and bid on with /ah. 
 - For **my-ah-layout** "." represents the players auctions that are active or unclaimed by the player.
 
-Other item like "#" or "s" can be edited with the following format: (example is the "s" item)
+Other item like "#" or "s" can be edited with the following format: (Example using the "s" item)
 ```
 s:
   ==: org.bukkit.inventory.ItemStack
