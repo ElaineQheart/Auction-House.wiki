@@ -2,14 +2,14 @@ Throughout this page **/auctionhouse** can be replaced with **/ah** and vise-ver
 
 # Permissions
 
-### auctionhouse.ah
+## auctionhouse.ah
 Access to the **/auctionhouse** command and the following sub-commands for those commands:
 - about
 - bid
 - sell
 This permission is given by default to all members.
 
-### auctionhouse.admin
+## auctionhouse.admin
 Access to the following sub-commands for **/auctionhouse**:
 - admin
 - ban
