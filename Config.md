@@ -168,4 +168,4 @@ s:
 - "id:" is the item id of the item you want the item you want to use. This is the only thing you should change if you are just changing the item to another vanilla item.
 - "schema_version:" is the schematic version of the item.
 
-Other items in the auction can be customized that are not in the two menus that can be edited. and they can all be found in the layout.yml file.
+Other items in the auction can be customized that are not in the two menus that can be edited. and they can all be found in the layout.yml file. If you want to add a custom item to the **layout.yml** file, an easy way to do this is hold the item in your hand and run the command **/ah test saveitemtolayout.yml**. This will add the item to the **layout.yml** file which can be copied, pasted, and edited to use as a button in the auction house gui.
