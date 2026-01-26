@@ -58,6 +58,7 @@ This command summons an non-moving invincible villager that when right clicked o
 
 ## /ah summon display <type> <item rank>
 This command summons a auction display as seen in the image bellow that allows players to directly purchase or bid on the auction directly from the display by right-clicking the item. The `<type>` value must be `ending-soon` or `highest-price`. The `ending-soon` type will display the auction that is closest to expiring if the `<item rank>` value is set to 1. The `highest-price` value will display the most expensive auction if the `<item rank>` value is set to `1`. The `<item rank>` value for the `highest-price` `<type>` value will decide what rank of the highest price is displayed. For example if `2` is the value for `<item rank>` then the 2nd most expensive item on the auction house will be displayed if the `<type>` value is `highest-price`. For the `ending-soon` `<type>` value, `<item rank>` means the which rank of the closest to expiring on the auction house will be displayed. For example if `3` is the value for `<item rank>` then the 3rd closest item to expiring on the auction house will be displayed if the `<type>` value is `ending-soon`. The `<item rank>` value must be an integer. To delete this display, break any part of the display in creative with the `auctionhouse.admin` permission.
+
 <img width="355" height="355" alt="image" src="https://github.com/user-attachments/assets/5dcc4271-9d74-4e88-8174-02f528f6b51d" />
 
 ## /ah test saveitemtolayout.yml
