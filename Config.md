@@ -168,7 +168,7 @@ s:
 
 But there's an easier way to customize items than doing it manually: just hold your custom item (even with a custom texture) in your main hand and type [/ah test saveitemtolayout.yml]. This will save your item in the correct format in this file under "test". Now you can just copy-paste it to wherever you want to.
 
-Other items that are not in these two menus can also be customized and edited in this file. Sounds for the auction house interactions can also be changed in the layout.yml file:
+Other items that are not in these two menus can also be customized and edited in this file. Sounds for the auction house interactions can be changed in the layout.yml file by editing these values found at the bottom of the file:
 ```
 sounds:
   click: "UI_STONECUTTER_SELECT_RECIPE"
