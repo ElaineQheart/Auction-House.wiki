@@ -76,7 +76,7 @@ How much the bid price increases each time a player bids. (Players cam always bi
 Don't change this value if it is in your config.yml file.
 
 ### currency-symbol
-Old value for config.yml files generated on versions before [1.3.8](https://github.com/ElaineQheart/Auction-House/wiki/Update-Changelogs-History#138). Can now be edited in [messages.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#messages.yml)
+Old value for config.yml files generated on versions before [1.3.8](https://github.com/ElaineQheart/Auction-House/wiki/Update-Changelogs-History#138). Can now be edited in [messages.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#messagesyml)
 
 # permissions.yml
 
