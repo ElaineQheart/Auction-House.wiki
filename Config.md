@@ -127,11 +127,12 @@ If a player has none of these permissions, the default values from the [config.y
 # messages.yml
 _A raw default messages.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/messages.yml)._
 
-At the top of the messages.yml file you will see the list of color codes and text format codes but MiniMessage also can be used. (See https://docs.papermc.io/adventure/minimessage/) Not recommended to edit the messages.yml file unless you know what you are doing because one instance improper yaml formatting can cause the auction house to not be able to be used. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted but that can also be hard to understand.
+At the top of the messages.yml file you will see the list of color codes and text format codes, but MiniMessages can also be used. (See https://docs.papermc.io/adventure/minimessage/) It is not recommended to edit the messages.yml file unless you know what you are doing, because a single improper yaml formatting issue can cause the auction house plugin to be unusable. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted.
 # layout.yml
 _A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
 
-Just like the messages.yml file, wrongly formatting this file can cause the auction house to not be used. The first section should be formatted as follows:
+Just like for the messages.yml file, wrongly formatting this file can cause the auction house plugin to be unusable.
+The first section is formatted as follows:
 ```
 ah-layout:
   - '# # # # # # # # #'
@@ -148,11 +149,9 @@ my-ah-layout:
   - '# # # # # # # # #'
   - 'b o # p r n # d i'
 ```
-This first section of the layout.yml file allows you to move around the icons in the auction house gui layout and the my auctions gui layout.
+This first section of the layout.yml file allows you to move around the icons in the auction house gui layout and the my-auctions GUI layout. You can even delete a row to make the GUI smaller. There's a space character between every other character to make it seem arranged clearly.
 
-The "." icon cannot be changed because it represents and item that changes. Its position can be moved however and the amount like if you want all background items to be replaced by auction slots, replace "#" with ".".
-- For **ah-layout** "." represents the active auctions players can buy and bid on with /ah. 
-- For **my-ah-layout** "." represents the players auctions that are active or unclaimed by the player.
+The "." icon represents a slots where auction items are displayed. If you want a completely empty spot, replace it with a space character
 
 Other item like "#" or "s" can be edited with the following format: (Example using the "s" item)
 ```
@@ -164,8 +163,9 @@ s:
   schema_version: 1
 ```
 - Only change "==: org.bukkit.inventory.ItemStack" if you are using a custom plugin to add items like ItemsAdder. 
-- "DataVersion" is the Data Version of the item you want to use.
+- "DataVersion" is the Data Version of the item you want to use (it changes in every new minecraft version)
 - "id:" is the item id of the item you want the item you want to use. This is the only thing you should change if you are just changing the item to another vanilla item.
-- "schema_version:" is the schematic version of the item.
 
-Other items in the auction can be customized that are not in the two menus that can be edited. and they can all be found in the layout.yml file. If you want to add a custom item to the **layout.yml** file, an easy way to do this is hold the item in your hand and run the command **/ah test saveitemtolayout.yml**. This will add the item to the **layout.yml** file which can be copied, pasted, and edited to use as a button in the auction house gui.
+But there's an easier way to customize items than doing it manually: just hold your custom item (even with a custom texture) in your main hand and type [/ah test saveitemtolayout.yml]. This will save your item in the correct format in this file under "test". Now you can just copy-paste it to wherever you want to.
+
+Also other items from the auction house can be customized that are not in these two menus that are editable. If you want to add a custom item to the **layout.yml** file, an easy way to do this is hold the item in your hand and run the command **/ah test saveitemtolayout.yml**. This will add the item to the **layout.yml** file which can be copied, pasted, and edited to use as a button in the auction house gui.
