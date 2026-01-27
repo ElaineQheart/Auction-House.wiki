@@ -168,4 +168,4 @@ s:
 
 But there's an easier way to customize items than doing it manually: just hold your custom item (even with a custom texture) in your main hand and type [/ah test saveitemtolayout.yml]. This will save your item in the correct format in this file under "test". Now you can just copy-paste it to wherever you want to.
 
-Also other items from the auction house can be customized that are not in these two menus that are editable. If you want to add a custom item to the **layout.yml** file, an easy way to do this is hold the item in your hand and run the command **/ah test saveitemtolayout.yml**. This will add the item to the **layout.yml** file which can be copied, pasted, and edited to use as a button in the auction house gui.
+Other items that are not in these two menus can also be customized and edited in this file.
