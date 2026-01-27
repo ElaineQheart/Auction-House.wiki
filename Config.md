@@ -168,4 +168,16 @@ s:
 
 But there's an easier way to customize items than doing it manually: just hold your custom item (even with a custom texture) in your main hand and type [/ah test saveitemtolayout.yml]. This will save your item in the correct format in this file under "test". Now you can just copy-paste it to wherever you want to.
 
-Other items that are not in these two menus can also be customized and edited in this file.
+Other items that are not in these two menus can also be customized and edited in this file. Sounds for the auction house interactions can also be changed in the layout.yml file:
+```
+sounds:
+  click: "UI_STONECUTTER_SELECT_RECIPE"
+  open-enderchest: "BLOCK_ENDER_CHEST_OPEN"
+  close-enderchest: "BLOCK_ENDER_CHEST_CLOSE"
+  break-wood: "BLOCK_WOOD_BREAK"
+  experience: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  villager-deny: "ENTITY_VILLAGER_NO"
+  open-shulker: "BLOCK_SHULKER_BOX_OPEN"
+  close-shulker: "BLOCK_SHULKER_BOX_CLOSE"
+```
+Simply replace the sound you wish to change with a new one. A list of valid sounds can be found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
