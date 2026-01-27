@@ -1,6 +1,6 @@
 # Welcome to the Auction House wiki!
 
-This wiki provides in depth descriptions of setup instructions, commands & permissions, configuration, and more. Use the navigation bar on the right to go to different pages or click on the text bellow.
+This wiki provides in depth information of setup instructions, commands & permissions, configuration, and more. Use the navigation bar on the right to go to different pages or click on the text bellow.
 
 - [Setup](https://github.com/ElaineQheart/Auction-House/wiki/setup)
 - [Commands & Permissions](https://github.com/ElaineQheart/Auction-House/wiki/Commands-&-Permissions)
