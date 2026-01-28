@@ -36,7 +36,7 @@ Sends information about this plugin to the player that executed the command.
 Sells the player's held item to the auction house as a bin auction with the price provided in <price>. If the `[amount]` value is provided then only the amount provided of the player is taken and sold from the players held item. `<price>` must be a whole number greater than 0 and `[amount]` must be a integer greater than 0. For the `<price>` you can also use K or M: `/ah sell 4.2k`. This command does nothing if run by the console.
 
 ## `/ah bid <price> [amount]`
-Sells the player's held item to the auction house as a bid auction with the starting price provided in <price>. If the `[amount]` value is provided then only the amount provided of the player is taken and sold from the players held item. `<price>` must be a number value and `[amount]` must be a integer. This command does nothing if run by the console.
+Works exactly like the `ah sell` command, but puts the auction on the ah as a bid auction instead of a bin (buy it now) auction.
 
 ## `/ah admin`
 This command opens the auction house gui with the ability to manually expire/take down auctions with a provided reason. This command does nothing if run by the console.
