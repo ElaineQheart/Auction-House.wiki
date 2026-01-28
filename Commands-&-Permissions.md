@@ -66,4 +66,4 @@ The `<item rank>` value decides what rank of item is displayed. For example, if 
 <img width="355" height="355" alt="image" src="https://github.com/user-attachments/assets/5dcc4271-9d74-4e88-8174-02f528f6b51d" />
 
 ## `/ah test saveitemtolayout.yml`
-This command will save your held item to the **layout.yml** file. This is useful if you want an item in the `/ah` gui to be a custom item. See [layout.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#layoutyml).
+This command saves your held item to the **layout.yml** file. This is useful if you want an item in the `/ah` gui to be a custom item. See [layout.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#layoutyml).
