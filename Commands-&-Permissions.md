@@ -42,13 +42,14 @@ Works exactly like the `/ah sell` command, but puts the auction up a bid auction
 This command opens the auction house gui with the ability to manually expire/take down auctions with a provided reason. This command does nothing if run by the console.
 
 ## `/ah ban <player> <time in days> <reason>`
-This command prevents the provided player in `<player>` to not be able to create auctions for the time specified in `<time in days>` with the reason provided in `<reason>`. `<player>` must be a player, `<time in days>` must be an integer, and `<reason>` must be string.
+This command prevents the provided player `<player>` to not be able to create auctions for the time specified in `<time in days>` with the reason provided in `<reason>`. `<player>` must be a player, `<time in days>` must be an integer, and `<reason>` must be string.
 
 ## `/ah pardon <player>`
-This command allows a previously banned player provided in `<player>` to be able to create auctions. `<player>` must be a player.
+This command unbans a previously banned player `<player>`.
 
 ## `/ah blacklist <add/undo> <type> [text]`
-This command can be used to add or undo a blacklisted item on the auction house. Blacklisted items cannot be posted on the auction house by players. Use `/ah blacklist add` to add a blacklisted item and use `/ah blacklist undo` to remove a blacklisted item. `<type>` can be `all`, `contains_lore`, `custom_model_data`, `exact`, `item_model`, `material`, or `name_contains`. `[text]` is the item information and is not required to be specified for `exact`, `material`, and `all` `<type>` values, if `[text]` is not provided the blacklisted item will be your held item. For other `<type>` values the `[text]` value must be a string that matches the item you want to blacklist or undo a blacklist based on the `<type>` value. The `[text]` value must be provided no matter the `<type>` value if you are using this command with the console or the command will not run. Using `all` as the `<type>` value will blacklist all items from being put on the auction house.
+This command can be used to add or undo a blacklisted item on the auction house. Blacklisted items cannot be posted on the auction house by players. Use `/ah blacklist add` to add a blacklisted item and use `/ah blacklist undo` to remove a blacklisted item. The `<type>` argument is to be specified when you add something to the blacklist. It can be `all`, `contains_lore`, `custom_model_data`, `exact`, `item_model`, `material`, or `name_contains`. 
+`[text]` must be specified only for `contains_lore`, `custom_model_data`, item_model` and `name_contains`. If `[text]` is not provided the blacklisted item will be your held item. For other `<type>` values the `[text]` has to be specified. Using `all` as the `<type>` value will blacklist all items from being put on the auction house.
 
 ## `/ah reload`
 This command reloads the plugin. Making changes to the plugin files requires this command to be run for the auction house to recognize them without restarting the server.
