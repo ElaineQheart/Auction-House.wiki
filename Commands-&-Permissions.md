@@ -49,7 +49,9 @@ This command unbans a previously banned player `<player>`.
 
 ## `/ah blacklist <add/undo> <type> [text]`
 This command can be used to add or undo a blacklisted item on the auction house. Blacklisted items cannot be posted on the auction house by players. Use `/ah blacklist add` to add a blacklisted item and use `/ah blacklist undo` to remove a blacklisted item. The `<type>` argument is to be specified when you add something to the blacklist. It can be `all`, `contains_lore`, `custom_model_data`, `exact`, `item_model`, `material`, or `name_contains`. 
-`[text]` must be specified only for `contains_lore`, `custom_model_data`, item_model` and `name_contains`. If `[text]` is not provided the blacklisted item will be your held item. For other `<type>` values the `[text]` has to be specified. Using `all` as the `<type>` value will blacklist all items from being put on the auction house.
+Using `all` as the `<type>` value will blacklist all items from being put on the auction house, which is useless.
+For `exact`, `material` and `item_nodel` you can hold an item in your main hand, which then is used. With `item_model` you can block items that have a custom texture.
+For `contains_lore`, `custom_model_data` and `name_contains` you have to use the `[text]` argument. You can also use a `[text]` argument for `item_model`. If you do, the item in your main hand is ignored.
 
 ## `/ah reload`
 This command reloads the plugin. Making changes to the plugin files requires this command to be run for the auction house to recognize them without restarting the server.
