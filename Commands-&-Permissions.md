@@ -1,4 +1,4 @@
-Throughout this page `/auctionhouse` can be replaced with `/ah` and vise-versa.
+Throughout this page `/auctionhouse` can be replaced with `/ah` and vice-versa. Every command and even this alias can be changed in the [messages.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#messagesyml)
 
 # Permissions
 
