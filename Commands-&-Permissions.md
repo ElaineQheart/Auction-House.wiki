@@ -48,10 +48,10 @@ This command prevents the provided player `<player>` to not be able to create au
 This command unbans a previously banned player `<player>`.
 
 ## `/ah blacklist <add/undo> <type> [text]`
-This command can be used to add or undo a blacklisted item on the auction house. Blacklisted items cannot be posted on the auction house by players. Use `/ah blacklist add` to add a blacklisted item and use `/ah blacklist undo` to remove a blacklisted item. The `<type>` argument is to be specified when you add something to the blacklist. It can be `all`, `contains_lore`, `custom_model_data`, `exact`, `item_model`, `material`, or `name_contains`. 
-Using `all` as the `<type>` value will blacklist all items from being put on the auction house, which is useless.
-For `exact`, `material` and `item_nodel` you can hold an item in your main hand, which then is used. With `item_model` you can block items that have a custom texture.
-For `contains_lore`, `custom_model_data` and `name_contains` you have to use the `[text]` argument. You can also use a `[text]` argument for `item_model`. If you do, the item in your main hand is ignored.
+This command can be used to add or remove blacklist rules for the auction house. Blacklisted items cannot be put up on the auction house. Use `/ah blacklist add` to add a blacklisted item and use `/ah blacklist undo` to remove your last rule. The `<type>` argument has to be specified when you add something to the blacklist. It can be `all`, `contains_lore`, `custom_model_data`, `exact`, `item_model`, `material`, or `name_contains`. 
+Using `all` as the `<type>` value will blacklist all items, which you shouldn't use unless you know what you're doing.
+For `exact`, `material` and `item_model` you can hold an item in your main hand to be used. With `item_model` you can blacklist items that have a custom texture.
+For `contains_lore`, `custom_model_data` and `name_contains` you have to use the `[text]` argument. The `name_contains` blacklists items that have a custom name, for example when renamed in an anvil. If you want to blacklist a vanilla item, use `material` instead. You can also use a `[text]` argument for `item_model`. If you do, the item in your main hand is ignored.
 
 ## `/ah reload`
 This command reloads the plugin. Making changes to the plugin files requires this command to be run for the auction house to recognize them without restarting the server.
