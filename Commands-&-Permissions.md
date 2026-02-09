@@ -7,6 +7,7 @@ Access to the `/auctionhouse` command and the following sub-commands for those c
 - `about`
 - `bid`
 - `sell`
+- `help`
 This permission is given by default to all members.
 
 ## `auctionhouse.admin`
@@ -37,6 +38,9 @@ Sells the player's held item to the auction house as a bin auction with the pric
 
 ## `/ah bid <price> [amount]`
 Works exactly like the `/ah sell` command, but puts the auction up a bid auction instead of a bin (buy it now) auction.
+
+## `/ah help`
+Displays all the commands the player can use with small descriptions of what each command does.
 
 ## `/ah admin`
 This command opens the auction house gui with the ability to manually expire/take down auctions with a provided reason. This command does nothing if run by the console.
