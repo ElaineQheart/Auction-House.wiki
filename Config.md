@@ -127,7 +127,9 @@ If a player has none of these permissions, the default values from the [config.y
 # messages.yml
 _A raw default messages.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/messages.yml)._
 
-At the top of the messages.yml file you will see the list of color codes and text format codes, but MiniMessages can also be used. (See https://docs.papermc.io/adventure/minimessage/) It is not recommended to edit the messages.yml file unless you know what you are doing, because a single improper yaml formatting issue can cause the auction house plugin to be unusable. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted.
+At the top of the messages.yml file you will see the list of color codes and text format codes, but MiniMessages can also be used. (See https://docs.papermc.io/adventure/minimessage/) All It is not recommended to edit the messages.yml file unless you know what you are doing, because a single improper yaml formatting issue can cause the auction house plugin to be unusable. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted.
+
+_Tip: %price-trim% can be used instead of %price% if you want to format your numbers like 1.5k instead of 1500!_
 # layout.yml
 _A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
 
