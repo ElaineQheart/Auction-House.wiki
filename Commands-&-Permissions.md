@@ -8,6 +8,7 @@ Access to the `/auctionhouse` command and the following sub-commands for those c
 - `bid`
 - `sell`
 - `help`
+
 This permission is given by default to all members.
 
 ## `auctionhouse.admin`
