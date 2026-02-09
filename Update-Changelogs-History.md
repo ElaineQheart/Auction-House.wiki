@@ -1,9 +1,23 @@
-## 1.4.1
+## 1.4.3
+- added simple transaction logging [date, buyer, seller, item-name, amount, price, is-BID-auction]
+- added [/ah help]
+- auction master npc can't be picked up by using the [ClickVillagers plugin](https://modrinth.com/plugin/clickvillagers) anymore
+- NPCs can't be removed by players who are only in creative mode anymore. You also need the moderator permission to do that.
+- to summon a display, the surrounding blocks must now be air
+- made the item displays more customizable in messages.yml
+- added %price-trim% as a placeholder in the messages.yml file if you want to display "3.2K coins" instead of "3,200 coins"
+- fixed an update problem from early versions of the plugin
 
+## 1.4.2
+- fixed miniMessages not working in item lore
+- the maximum collect-sold-item value isn't capped at 21474836.47 coins anymore
+- you can sell items now for more than 1 billion coins
+- added support for multi-language item search through Locale-API ([https://www.spigotmc.org/resources/api-locale-api.105038//api-locale-api.105038/](https://www.spigotmc.org/resources/api-locale-api.105038/)). If installed, people can search item materials/enchantments in their own language that they have selected in their minecraft settings. Subject to change as I noticed that the plugin isn't updated anymore
+
+## 1.4.1
 - the plugin should now also work in versions prior to 1.21.5 
 
 ## 1.4
-
 - added BID Auctions [/ah bid <amount>]
 - minimum bin/bid price
 - [/ah about]
