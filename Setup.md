@@ -4,7 +4,7 @@ Auction House supports Bukkit, Spigot, Paper, and Purpur server types and all ve
 # Requirements
 Before using this plugin, you must have these dependent plugins:
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) - https://www.spigotmc.org/resources/vault.34315/
-- Any economy plugin, like [Essential](https://essentialsx.net/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/).
+- Any economy plugin, like [EssentialsX](https://essentialsx.net/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/).
 
 # Downloading The Plugin
 You can download the plugin officially from 1 of 3 sources:
