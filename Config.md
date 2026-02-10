@@ -114,7 +114,7 @@ bid-auction-duration:
   yourPermission: #
   yourPermission: #
 ```
-The permission name is the permission that you use in your permissions plugin to give players. The permission is not "**auctionhouse.yourPermission**" unless that's what you set **yourPermission** too. The **#** must be a number for each value. If you include a "." in your permission, soround the permission with quotations so it looks like this: `"yourPermission.yourPermission": #`. You don't include the "" when putting the permission in your permission plugin.
+The permission name is the permission that you use in your permissions plugin to give players. The permission is not "**auctionhouse.yourPermission**" unless that's what you set **yourPermission** too. The **#** must be a number for each value. If you include a "." in your permission, surround the permission with quotations so it looks like this: `"yourPermission.yourPermission": #`. You don't include the "" when putting the permission in your permission plugin.
 
 **- auction-slots:** The **#** represents the max number of auctions a player with this permission can have up at a time. 
 
