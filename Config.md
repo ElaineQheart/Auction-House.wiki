@@ -99,7 +99,7 @@ bid-auction-duration:
 #    mvp: 10800 # 3 hours
 #    custom.example.permission: 86400 # 24 hours
 ```
-The sudo text(lines starting with #) is an example of of a working permissions.yml file. The format for this file is as follows:
+The sudo text(lines starting with #) is an example of a working permissions.yml file. The format for this file is as follows:
 ```
 auction-slots:
   yourPermission: #
