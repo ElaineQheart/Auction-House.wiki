@@ -1,7 +1,7 @@
 Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does. All files can be reset by simply deleting them and restarting the server.
 # config.yml
 
-_[Raw default config.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
+_[Raw default config.yml file as of plugin version 1.4.4:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
@@ -20,6 +20,7 @@ bid-auction-duration: 7200                  # the time a bidding auction lasts i
 min-bid: 1                                  # the minimum bid price
 last-bid-extra-time: 60                     # if the auction time is less than this when a bid is placed, it's set to this
 bid-increase-percent: 25                    # how much each bid has to increase at least
+use-adventure-text-minimessages: true           # I found that not using it is a little bit lag friendlier
 ```
 ### tax
 The tax set is the amount of currency the player putting up the auction will not get when their auction is bought based on the price it is bought for. Example: If a player buys an item off the auction house for $1000 the player that put up the auction will get $990 if this value is set to **0.01**. Set this to **0** if you want to disable tax. This value must be a number. 
@@ -72,8 +73,11 @@ The time in seconds a bid auction is set to if a player bids on the auction when
 ### bid-increase-percent
 How much the bid price increases each time a player bids. (Players cam always bid higher than this) Example: If the current bid of an action is $1000 and this value is set to **25**, a player must bid at least $1250 for it to be a valid bid. This value must be an integer.
 
+### use-adventure-text-minimessages
+Whether or not to use the minimessage api for text. This value must be true or false.
+
 ### plugin-version
-Don't change this value if it is in your config.yml file.
+Don't change this value.
 
 ### currency-symbol
 Old value for config.yml files generated on versions before [1.3.8](https://github.com/ElaineQheart/Auction-House/wiki/Update-Changelogs-History#138). Can now be edited in [messages.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#messagesyml)
