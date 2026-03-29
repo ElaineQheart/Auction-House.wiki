@@ -41,7 +41,7 @@ Whether or not players automatically get their money from sold auctions. If it i
 If set to true players will be able to choose to buy only a certain amount of an item from a bin auction. If set to false players can only buy the entire stack of the auction. This value must be true or false.
 
 ### admin-permission
-The permission name for admin commands. (See Commands & Permissions). This value must be a string.
+The permission name for admin commands. ([See Commands & Permissions](https://github.com/ElaineQheart/Auction-House/wiki/Commands-&-Permissions)). This value must be a string.
 
 ### display-update
 The interval in ticks between item display updates. This value must be an integer. Set to 1 for instant updates, but this can affect server performance. Value of 20 recommended.
