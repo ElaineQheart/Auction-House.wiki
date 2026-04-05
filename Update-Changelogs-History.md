@@ -1,3 +1,9 @@
+## 1.4.5
+- bugfix: numbers over 1b were showed as 1e9 instead of 1,000,000,000
+- the ah now stays open when buying an item
+- added a slightly different message as auction announcement to distinguish between BIN and BID auctions.
+- fixed a small bug when updating from an old version of the plugin: it would always put the currency symbol before the number instead of copying the old setting of the config over to the messages.yml file 
+
 ## 1.4.4
 - fixed a typo in "ban-usage": It's supposed to be a § sign and not a $ sign.
 - added PlaceholderAPI support (%auctionhouse_announcements% > "enabled" or "disabled" and %auctionhouse_active_auctions% > number of active auctions for the player)
