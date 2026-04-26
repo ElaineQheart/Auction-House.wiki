@@ -4,7 +4,7 @@
 - fixed issue with interacting with a paper item that is on the 3rd slot on the ah (when the layout was changed)
 - fixed display item names being in capital letters bruh
 - restructured parts of the codebase relating to operations that have to be saved persistently
-- fixed a critical bug that led you duplicate items (create an auction, open the cancel auction menu, let a friend partially buy the item, you cancel the auction)
+- fixed a critical bug that led you duplicate items
 
 ## 1.4.5
 - bugfix: numbers over 1b were showed as 1e9 instead of 1,000,000,000
