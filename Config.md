@@ -15,12 +15,14 @@ auction-announcements: true                 # announce when someone puts an item
 bin-auctions: true                          # BIN = Buy It Now [/ah sell <amount>]
 bin-auction-duration: 172800                # the time an auction lasts in seconds (60*60*48 = 172800)
 min-bin: 1                                  # the minimum sell price
+max-bin: -1                                 # limit the sell price; set to -1 to disable
 bid-auctions: true                          # enables actual auctions by typing [/ah bid <amount>]
 bid-auction-duration: 7200                  # the time a bidding auction lasts in seconds (60*60*2 = 7200)
 min-bid: 1                                  # the minimum bid price
+max-bid: -1                                 # limit the bid price; set to -1 to disable
 last-bid-extra-time: 60                     # if the auction time is less than this when a bid is placed, it's set to this
 bid-increase-percent: 25                    # how much each bid has to increase at least
-use-adventure-text-minimessages: true           # I found that not using it is a little bit lag friendlier
+use-adventure-text-minimessages: true       # I found that not using it is a little bit lag friendlier
 ```
 ### tax
 The tax set is the amount of currency the player putting up the auction will not get when their auction is bought based on the price it is bought for. Example: If a player buys an item off the auction house for $1000 the player that put up the auction will get $990 if this value is set to **0.01**. Set this to **0** if you want to disable tax. This value must be a number. 
@@ -58,14 +60,20 @@ The default duration in seconds of bin auctions if the player posting the auctio
 ### min-bin
 The minimum price a player can sell/bin an item on the auction house for. This value must be a number.
 
+### max-bin
+The maximum price a player can sell/bin an item on the auction house for. Set this value to -1 to disable the max bin value. This value must be a number.
+
 ### bin-auctions
 Set to true to enable bid auctions which can be made with /ah bid <price>. Set to false to not allow bid auctions on your server. If bid and bin auctions are disabled players can not put items on the auction house. This value must be true or false.
 
 ### bin-auction-duration
 The default duration in seconds of bid auctions if the player posting the auction has no other permission to increase this value. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be an integer.
 
-### min-bin
+### min-bib
 The minimum starting price a player can post a bid auction for an item on the auction house for. This value must be a number.
+
+### max-bib
+The maximum starting price a player can post a bid auction for an item on the auction house for. Set this value to -1 to disable the max bid value. This value must be a number.
 
 ### last-bid-extra-time
 The time in seconds a bid auction is set to if a player bids on the auction when the remaining time is less than this value. Example: If a player bids on an auction with 30 seconds left and this value is set to **60**, the remaining time of the auction will be set to 60 seconds. This value must be an integer.
