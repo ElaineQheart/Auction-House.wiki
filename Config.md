@@ -1,7 +1,7 @@
 Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does. All files can be reset by simply deleting them and restarting the server.
 # config.yml
 
-_[Raw default config.yml file as of plugin version 1.4.4:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
+_[Raw default config.yml file as of plugin version 1.4.6:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
@@ -69,10 +69,10 @@ Set to true to enable bid auctions which can be made with /ah bid <price>. Set t
 ### bin-auction-duration
 The default duration in seconds of bid auctions if the player posting the auction has no other permission to increase this value. (See [permissions.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#permissionsyml)) This value must be an integer.
 
-### min-bib
+### min-bid
 The minimum starting price a player can post a bid auction for an item on the auction house for. This value must be a number.
 
-### max-bib
+### max-bid
 The maximum starting price a player can post a bid auction for an item on the auction house for. Set this value to -1 to disable the max bid value. This value must be a number.
 
 ### last-bid-extra-time
@@ -92,7 +92,7 @@ Old value for config.yml files generated on versions before [1.3.8](https://gith
 
 # permissions.yml
 
-_[Raw default permissions.yml file as of plugin version 1.4.1:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
+_[Raw default permissions.yml file as of plugin version 1.4.6:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
 ```
 auction-slots:
 bin-auction-duration:
