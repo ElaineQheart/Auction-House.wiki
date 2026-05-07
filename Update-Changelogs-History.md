@@ -1,3 +1,6 @@
+## 1.4.7
+- made it possible to reset the search without the need to right-click (when using geyser and bedrock version of minecraft). Just click on the paper on the left side of the anvil gui menu without typing anything
+
 ## 1.4.6
 - fixed partial selling. It broke in version 1.4.4
 - added maximum bid and bin price
