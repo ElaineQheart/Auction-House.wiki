@@ -1,3 +1,6 @@
+## 1.4.10
+- [technical] switched base 64 encoder to java, because SnakeYAML removed its Base64Coder class since version 2.3 
+
 ## 1.4.9
 - added more stuff to be included in the log files other than item transactions:
   - setting up an auction
