@@ -7,7 +7,7 @@ Before using this plugin, you must have these dependent plugins:
 - Any economy plugin, like [EssentialsX](https://essentialsx.net/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/).
 
 # Downloading The Plugin
-You can download the plugin officially from 1 of 3 sources:
+You can download the plugin officially from 1 of 4 sources:
 - [SpigotMC](https://www.spigotmc.org/resources/auction-house.125238/) - https://www.spigotmc.org/resources/auction-house.125238/
 - [Modrinth](https://modrinth.com/plugin/auction-house-plugin) - https://modrinth.com/plugin/auction-house-plugin
 - [Hanger](https://hangar.papermc.io/ElaineQheart/AuctionHousePlugin) - https://hangar.papermc.io/ElaineQheart/AuctionHousePlugin
