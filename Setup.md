@@ -1,5 +1,5 @@
 # Supported Server Types and Versions
-Auction House supports Bukkit, Spigot, Paper, Purpur, and Folia server types and all versions from 1.21.0 to 26.2. Other forks of Spigot and Paper may work and versions prior to 1.21.0 but it is not guaranteed.
+Auction House supports Bukkit, Spigot, Paper, Purpur, and Folia server types and all Minecraft Java versions from 1.21.0 to 26.2. Other forks of Spigot and Paper may work and versions prior to 1.21.0 but it is not guaranteed.
 
 # Requirements
 Before using this plugin, you must have these dependent plugins:
