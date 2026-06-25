@@ -1,7 +1,7 @@
 Configuring the Auction House plugin is relatively simple. Every configuration of the plugin that you can configure is listed here with a short description of what it does. All files can be reset by simply deleting them and restarting the server.
 # config.yml
 
-_[Raw default config.yml file as of plugin version 1.4.6:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
+_[Raw default config.yml file as of plugin version 1.5:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/config.yml)_
 ```
 tax: 0.01                                   # 1% tax
 auction-setup-time: 30                      # the time it takes to put an item on auction
@@ -22,7 +22,7 @@ min-bid: 1                                  # the minimum bid price
 max-bid: -1                                 # limit the bid price; set to -1 to disable
 last-bid-extra-time: 60                     # if the auction time is less than this when a bid is placed, it's set to this
 bid-increase-percent: 25                    # how much each bid has to increase at least
-use-adventure-text-minimessages: true       # I found that not using it is a little bit lag friendlier
+use-adventure-text-minimessages: true       # setting this to false is a little bit lag friendlier
 ```
 ### tax
 The tax set is the amount of currency the player putting up the auction will not get when their auction is bought based on the price it is bought for. Example: If a player buys an item off the auction house for $1000 the player that put up the auction will get $990 if this value is set to **0.01**. Set this to **0** if you want to disable tax. This value must be a number. 
@@ -92,7 +92,7 @@ Old value for config.yml files generated on versions before [1.3.8](https://gith
 
 # permissions.yml
 
-_[Raw default permissions.yml file as of plugin version 1.4.6:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
+_[Raw default permissions.yml file as of plugin version 1.5:](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/permissions.yml)_
 ```
 auction-slots:
 bin-auction-duration:
@@ -142,10 +142,12 @@ _A raw default messages.yml file can be found [here](https://raw.githubuserconte
 At the top of the messages.yml file you will see the list of color codes and text format codes, but MiniMessages can also be used. (See https://docs.papermc.io/adventure/minimessage/) All It is not recommended to edit the messages.yml file unless you know what you are doing, because a single improper yaml formatting issue can cause the auction house plugin to be unusable. (A good bit of yaml file formatting guides can be found by simply searching online!) Console errors can help you understand what part of the messages.yml file is corrupted.
 
 _Tip: %price-trim% can be used instead of %price% if you want to format your numbers like 1.5k instead of 1500!_
+
 # layout.yml
 _A raw default layout.yml file can be found [here](https://raw.githubusercontent.com/ElaineQheart/Auction-House/refs/heads/master/src/main/resources/layout.yml)._
 
 Just like for the messages.yml file, wrongly formatting this file can cause the auction house plugin to be unusable.
+
 The first section is formatted as follows:
 ```
 ah-layout:
@@ -185,13 +187,16 @@ But there's an easier way to customize items than doing it manually: just hold y
 Other items that are not in these two menus can also be customized and edited in this file. Sounds for the auction house interactions can be changed in the layout.yml file by editing these values found at the bottom of the file:
 ```
 sounds:
-  click: "UI_STONECUTTER_SELECT_RECIPE"
-  open-enderchest: "BLOCK_ENDER_CHEST_OPEN"
-  close-enderchest: "BLOCK_ENDER_CHEST_CLOSE"
-  break-wood: "BLOCK_WOOD_BREAK"
-  experience: "ENTITY_EXPERIENCE_ORB_PICKUP"
-  villager-deny: "ENTITY_VILLAGER_NO"
-  open-shulker: "BLOCK_SHULKER_BOX_OPEN"
-  close-shulker: "BLOCK_SHULKER_BOX_CLOSE"
+  click: "ui.stonecutter.select_recipe"
+  open-enderchest: "block.ender_chest.open"
+  close-enderchest: "block.ender_chest.close"
+  break-wood: "block.wood.break"
+  experience: "entity.experience_orb.pickup"
+  villager-deny: "entity.villager.no"
+  open-shulker: "block.shulker_box.open"
+  close-shulker: "block.shulker_box.close"
+  npc-click: "ui.stonecutter.select_recipe"
+  open-bundle: "item.bundle.drop_contents"
+  close-bundle: "item.bundle.remove_one"
 ```
 Simply replace the sound you wish to change with a new one. A list of valid sounds can be found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
