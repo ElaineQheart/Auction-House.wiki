@@ -232,7 +232,7 @@ displays:
       base: "CHISELED_TUFF"
       sign: "DARK_OAK_WALL_SIGN"
 ```
-The `<type>` part of the command is the `highest_price` and `ending_soon` parts of the format. The `1`, `2`, and `default` parts represent the `<item rank>` part of the command. `default` is used when no number is defined in the `layout.yml` file that matches the number provided in the `<item rank>` part of the command. You can define as much item ranks to have their own unique display as you want. As an example for another item rank that is displayed when using the command `/ah summon display ending_soon 3`, the `layout.yml` file would look like this:
+The `<type>` part of the command is the `highest_price` and `ending_soon` parts of the format. The `1`, `2`, and `default` parts represent the `<item rank>` part of the command. `default` is used when no number is defined in the `layout.yml` file that matches the number provided in the `<item rank>` part of the command. You can define as much item ranks to have their own unique display as you want. As an example for a unique item rank display that is displayed when using the command `/ah summon display ending_soon 3`, the `layout.yml` file would look like this:
 ```
 displays:
   highest_price:
