@@ -266,4 +266,4 @@ displays:
       base: "CHISELED_TUFF"
       sign: "DARK_OAK_WALL_SIGN"
 ```
-You can change the blocks to any block from https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html but the sign must be a wall sign and the glass is recommended to be a transparent block so you can see the item displayed. blocks with data values are also supported, as an example for using a respawn anchor with all 4 glowstone consumed, you would set the `base` value to `"RESPAWN_ANCHOR:4"`
+You can change the blocks to any block from https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html but the `sign:` value must be a wall sign and the `glass:` value is recommended to be a transparent block so you can see the item displayed. Blocks with data values are also supported, as an example if you want to use a respawn anchor with all 4 charges, you would set the `base:` value to `"RESPAWN_ANCHOR:4"`
