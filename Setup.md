@@ -3,7 +3,7 @@ The latest version of Auction House supports Bukkit, Spigot, Paper, Purpur, and 
 
 # Requirements
 Before using this plugin, you must have these dependent plugins:
-- [Vault](https://www.spigotmc.org/resources/vault.34315/) - https://www.spigotmc.org/resources/vault.34315/
+- [Vault](https://www.spigotmc.org/resources/vault.34315/) or [VaultUnlocked](https://modrinth.com/plugin/vaultunlocked) if you use Folia.
 - Any economy plugin, like [EssentialsX](https://essentialsx.net/) or [BetterEconomy](https://www.spigotmc.org/resources/bettereconomy.96690/).
 
 # Downloading The Plugin
