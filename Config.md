@@ -200,3 +200,70 @@ sounds:
   close-bundle: "item.bundle.remove_one"
 ```
 Simply replace the sound you wish to change with a new one. A list of valid sounds can be found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+
+
+The displays of the auction house that are spawned with `/ah summon display <type> <item rank>` can be customized with the following part of the `layout.yml` file:
+```
+displays:
+  highest_price:
+    1:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF" #base: "RESPAWN_ANCHOR:4" #Supports any block with a data value
+      sign: "DARK_OAK_WALL_SIGN"
+    2:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    default:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+  ending_soon:
+    1:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    2:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    default:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+```
+The `<type>` part of the command is the `highest_price` and `ending_soon` parts of the format. The `1`, `2`, and `default` parts represent the `<item rank>` part of the command. `default` is used when no number is defined in the `layout.yml` file that matches the number provided in the `<item rank>` part of the command. You can define as much item ranks to have their own unique display as you want. As an example for another item rank that is displayed when using the command `/ah summon display ending_soon 3`, the `layout.yml` file would look like this:
+```
+displays:
+  highest_price:
+    1:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    2:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    default:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+  ending_soon:
+    1:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    2:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+    3:
+      glass: "YELLOW_STAINED_GLASS"
+      base: "GOLD_BLOCK"
+      sign: "BIRCH_WALL_SIGN"
+    default:
+      glass: "WHITE_STAINED_GLASS"
+      base: "CHISELED_TUFF"
+      sign: "DARK_OAK_WALL_SIGN"
+```
+You can change the blocks to any block from https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html but the sign must be a wall sign and the glass is recommended to be a transparent block so you can see the item displayed. blocks with data values are also supported, as an example for using a respawn anchor with all 4 glowstone consumed, you would set the `base` value to `"RESPAWN_ANCHOR:4"`
