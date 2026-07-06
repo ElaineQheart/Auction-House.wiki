@@ -1,3 +1,12 @@
+## 1.5.1 (2)
+- forgot some chat messages where the item name would be coloured or the text after an item would take on the colour of the item 
+
+## 1.5.1
+- fixed LayoutGenerator again. The BIN filter was missing. Made it so it automatically updates the layout.yml file when installing this or any future version of the plugin.
+- added search support through chat for older minecraft versions. (The MenuType class was added in 1.21.1, which makes it possible to create an anvil GUI without using NMS)
+- previously, if an item had a custom name that is not italic, it would still appear italic on item displays; fixed that.
+- created a fallback method for getting an item name. This new method is used when the item name returns "Stone". This happens for example when using the RoseStacker plugin. 
+
 ## 1.5
 - added full Folia server support
 - fixed a small mistake in the LayoutGenerator.java: The golden carrot for your bids wasn't included in the my-ah-layout (letter 'd'). If you installed the last version of this plugin as the first one on your server, make sure to delete the layout.yml file so it can update itself.
