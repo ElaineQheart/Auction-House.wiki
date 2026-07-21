@@ -169,18 +169,22 @@ This first section of the layout.yml file allows you to move around the icons in
 
 The "." icon represents a slots where auction items are displayed. If you want a completely empty spot, replace it with a space character
 
-Other item like "#" or "s" can be edited with the following format: (Example using the "s" item)
+Other item like "#" or "s" can be edited with the following format: (Example using the "#" item)
 ```
 s:
   ==: org.bukkit.inventory.ItemStack
-  DataVersion: 4671
-  id: minecraft:oak_sign
+  DataVersion: 4790
+  id: minecraft:black_stained_glass_pane
   count: 1
+  components:
+    minecraft:tooltip_display: '{hide_tooltip:1b}'
   schema_version: 1
 ```
 - Only change "==: org.bukkit.inventory.ItemStack" if you are using a custom plugin to add items like ItemsAdder. 
 - "DataVersion" is the Data Version of the item you want to use (it changes in every new minecraft version)
-- "id:" is the item id of the item you want the item you want to use. This is the only thing you should change if you are just changing the item to another vanilla item.
+- "id:" is the item id of the item you want to use. This is the only thing you should change if you are just changing the item to another vanilla item.
+- "count:" is the amount of the item displayed in that slot.
+- "components:" are the components of the item, the example above hides the tool tip that shows when a player hover's over the item. This parameter is optional.
 
 But there's an easier way to customize items than doing it manually: just hold your custom item (even with a custom texture) in your main hand and type [/ah test saveitemtolayout.yml]. This will save your item in the correct format in this file under "test". Now you can just copy-paste it to wherever you want to.
 
