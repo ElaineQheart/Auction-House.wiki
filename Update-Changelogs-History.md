@@ -1,3 +1,9 @@
+## 1.5.2
+- added a warning message when the tax is below 0% or equal to 100% and above
+- when no vault provider is found, it doesn't throw a huge error anymore
+- changes in the config.yml are now reloaded before everything else when /ah reload is used (use-adventure-text-minimessages for example changes the behaviour of other messages)
+- relocating dependencies (this should have been done right from the start)
+
 ## 1.5.1 (2)
 - forgot some chat messages where the item name would be coloured or the text after an item would take on the colour of the item 
 
