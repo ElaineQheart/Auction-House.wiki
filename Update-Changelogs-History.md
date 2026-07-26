@@ -1,3 +1,8 @@
+## 1.5.3
+- removed a System.out.println() from debugging
+- fixed the latest issue on Github about the arrows to switch pages in the ah
+(java.lang.IllegalArgumentException: fromIndex(105) > toIndex(0)) 
+
 ## 1.5.2
 - added a warning message when the tax is below 0% or equal to 100% and above
 - when no vault provider is found, it doesn't throw a huge error anymore
