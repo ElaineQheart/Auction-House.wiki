@@ -1,3 +1,9 @@
+## 1.5.4
+- fixed an issue that was posed on github where sometimes when collecting a sold bid auction, it would throw an error and you would not receive any money
+- put a space before the [CLICK] in the message in chat
+- ended bid auctions (bid auctions that somebody bought) now show a message that they are ended at the bottom (as it has always been supposed to be)
+- adventureAPIMessages now load correctly without a second server restart when updating the version of the plugin 
+
 ## 1.5.3
 - removed a System.out.println() from debugging
 - fixed the latest issue on Github about the arrows to switch pages in the ah
