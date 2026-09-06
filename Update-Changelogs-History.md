@@ -1,3 +1,8 @@
+## 1.5.5
+- added a bunch of scheduler fixes for Folia servers that shouldn't have any affect on other server loaders. If you still encounter any bugs on Folia or if there are any error messages in the console, don't hesitate to report them to me.
+- added the option to play a sound when a player creates an auction (found in layout.yml)
+- added '/ah sell 7b' for billions of coins
+
 ## 1.5.4
 - fixed an issue that was posed on github where sometimes when collecting a sold bid auction, it would throw an error and you would not receive any money
 - put a space before the [CLICK] in the message in chat
