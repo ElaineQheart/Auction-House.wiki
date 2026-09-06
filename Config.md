@@ -202,6 +202,7 @@ sounds:
   npc-click: "ui.stonecutter.select_recipe"
   open-bundle: "item.bundle.drop_contents"
   close-bundle: "item.bundle.remove_one"
+  create-auction: ""
 ```
 Simply replace the sound you wish to change with a new one. A list of valid sounds can be found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
 
