@@ -1,4 +1,3 @@
-# Developers
 Currently, there is no support to hook into the plugin. 
 Although, if you want to tweak it, you are free to fork it from the official repo: https://github.com/ElaineQheart/Auction-House.
 
