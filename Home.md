@@ -12,10 +12,3 @@ This wiki provides in depth information of setup instructions, commands & permis
 > - [layout.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#layoutyml)
 - [Support](https://github.com/ElaineQheart/Auction-House/wiki/support)
 - [Update Changelogs History](https://github.com/ElaineQheart/Auction-House/wiki/update-changelogs-history)
-
-
-# Developers
-Currently, there is no support to hook into the plugin. 
-Although, if you want to tweak it, you are free to fork it from the official repo: https://github.com/ElaineQheart/Auction-House.
-
-The [GPL-3.0 license](https://github.com/ElaineQheart/Auction-House?tab=GPL-3.0-1-ov-file#) states that you are free to change any behaviour as long as your fork is also made public.
