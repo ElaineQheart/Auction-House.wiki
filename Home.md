@@ -3,7 +3,7 @@
 This wiki provides in depth information of setup instructions, commands & permissions, configuration, and more. Use the navigation bar on the right to go to different pages or click on the text bellow.
 
 - [Setup](https://github.com/ElaineQheart/Auction-House/wiki/Setup)
-- [Hooked plugin features](https://github.com/ElaineQheart/Auction-House/wiki/Other-optional-plugins)
+- [Hooked plugin features](https://github.com/ElaineQheart/Auction-House/wiki/Hooked-plugin-features)
 - [Commands & Permissions](https://github.com/ElaineQheart/Auction-House/wiki/Commands-&-Permissions)
 - [Config](https://github.com/ElaineQheart/Auction-House/wiki/config)
 > - [config.yml](https://github.com/ElaineQheart/Auction-House/wiki/Config#configyml)
