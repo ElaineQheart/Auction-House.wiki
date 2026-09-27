@@ -1,5 +1,5 @@
 # Placeholder API
-The placeholder API can be used to customize player names. It is a soft dependency of the auction house plugin, such that player names are displayed correctly on auctioned items. It is completely optional; only compatibility has been added. You can download placeholder API [here](https://modrinth.com/plugin/placeholderapi).
+The placeholder API can be used to customize player names. It is a soft dependency of the auction house plugin such that player names are displayed correctly on auctioned items. It is completely optional; only compatibility has been added. You can download placeholder API [here](https://modrinth.com/plugin/placeholderapi).
 # Locale API
 If you want to translate the whole auction house plugin into another language, there are a few things to consider:
 - You can customize every message a player sees in-game through the messages.yml file. The entire file has already been translated into a few languages. They can be found in the [discord server](https://discord.gg/ePTwfDK6AY) in the channel called #resources. If you are up to the task to translate the plugin into a new language, please feel free to share it there so other people can use it too.
