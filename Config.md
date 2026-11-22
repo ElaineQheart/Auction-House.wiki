@@ -22,7 +22,8 @@ min-bid: 1                                  # the minimum bid price
 max-bid: -1                                 # limit the bid price; set to -1 to disable
 last-bid-extra-time: 60                     # if the auction time is less than this when a bid is placed, it's set to this
 bid-increase-percent: 25                    # how much each bid has to increase at least
-use-adventure-text-minimessages: true       # setting this to false is a little bit lag friendlier
+use-adventure-text-minimessages: true       # support for miniMessages like <yellow> in messages.yml
+vault-used-currency-name: ""                # leave empty to use default currency provided by Vault
 ```
 ### tax
 The tax set is the amount of currency the player putting up the auction will not get when their auction is bought based on the price it is bought for. Example: If a player buys an item off the auction house for $1000 the player that put up the auction will get $990 if this value is set to **0.01**. Set this to **0** if you want to disable tax. This value must be a number. 
@@ -83,6 +84,9 @@ How much the bid price increases each time a player bids. (Players cam always bi
 
 ### use-adventure-text-minimessages
 Whether or not to use the minimessage api for text. This value must be true or false.
+
+### vault-used-currency-name
+The VaultUnlocked currency name for the auction house to use. If you use Vault or want to use the default VaultUnlocked currency, leave this blank.
 
 ### plugin-version
 Don't change this value.
