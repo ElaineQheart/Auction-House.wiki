@@ -1,3 +1,6 @@
+## 1.5.8
+- added anvil reset button to reset search and auction listing order (if you changed the default layout in config.yml, you have to manually add the letter 'a' somewhere in the ah-layout) 
+
 ## 1.5.7
 - added support for multiple-currency plugins. When using VaultUnlocked and plugins with multiple currencies, it is now possible to change the currency used by the auction house plugin. The currency is set in the config.yml under "vault-used-currency-name". Leaving it blank causes to it use the the default currency
 - kept old Vault plugin support as fallback
