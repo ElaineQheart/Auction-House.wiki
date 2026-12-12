@@ -7,6 +7,8 @@ If you want to translate the whole auction house plugin into another language, t
 # Discord SRV
 Since version 1.5.6 of this plugin it is possible to send a discord message whenever a new auction listing is created in-game. This message embed even contains an image of the item that is being sold. It is possible thanks to the InteractiveChat DiscordSRV Addon. You can download it [HERE](https://modrinth.com/plugin/interactivechat-discordsrv-addon). 
 
+Video tutorial: https://youtu.be/WBaqKqnTJFg
+
 That plugin in return has three other dependencies that need to be added to the server: [Interactive Chat](https://modrinth.com/plugin/interactivechat?loader=folia&version=26.1.1), [Placeholder API](https://modrinth.com/plugin/placeholderapi), [Discord SRV](https://modrinth.com/plugin/discordsrv). You do not need to click these links though, because the dependencies are automatically downloaded if you download the main plugin from modrinth.
 
 In order to set up the discord bot, you need to configure Discord SRV. A documentation on how to do that can be found [here](https://docs.discordsrv.com/installation/initial-setup/).
