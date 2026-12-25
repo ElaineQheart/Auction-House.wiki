@@ -1,3 +1,8 @@
+## 1.5.9
+- Patched a dupe glitch. In order to use it, you had to [redacted] (because people told me I should not publish the instructions to dupe on older versions of the plugin in the update logs).
+- When a bid auction ends and the players are in that GUI, the GUI is now updated so that they can instantly claim the item, their bidded coins or the sold auction coins
+- improved server performance on playerPreferences.yml by not saving default preferences and not saving when nothing changed 
+
 ## 1.5.8
 - added anvil reset button to reset search and auction listing order (if you changed the default layout in config.yml, you have to manually add the letter 'a' somewhere in the ah-layout) 
 
